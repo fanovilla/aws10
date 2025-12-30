@@ -1,0 +1,6 @@
+subnet_group ,az_suffix ,cidr_block    ,comments
+ekscontrol   ,a         ,10.2.0.0/27   ,https://www.davidc.net/sites/default/subnets/subnets.html?network=10.2.0.0&mask=20&division=37.f723623510
+ekscontrol   ,b         ,10.2.0.32/27  ,
+eksdata      ,a         ,10.2.0.64/27  ,
+eksdata      ,b         ,10.2.0.96/27  ,
+vpnendpoint  ,a         ,10.2.3.224/27 ,
